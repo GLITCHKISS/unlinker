@@ -54,7 +54,7 @@ That takes about a minute and writes roughly 920 MB.
 
 ### 3. Convert textures and models
 
-Each model is its own entry folder holding `0000.g1m` and its `.g1t` textures. In the USA release they sit between entries `01083` and `02464`. For example, entries `01672`–`01674` are Tetra's three flintlock pistols.
+Each model is its own entry folder holding `0000.g1m` and its `.g1t` textures. In the USA release they sit between entries `01083` and `02464`. Many objects exist twice: a lighter in-game version and a more detailed one with higher-resolution textures. For example, entries `01672`–`01674` are Tetra's three flintlock pistols with 64×64 textures, and `02412`–`02414` are the same pistols with more geometry and 128×128 textures.
 
 Export a model with its textures:
 
