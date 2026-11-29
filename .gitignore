@@ -1,0 +1,15 @@
+# Game data: never commit ROMs or anything extracted from them
+*.3ds
+*.cci
+*.cia
+*.cxi
+*.cfa
+romfs/
+exefs/
+linkdata/
+extracted/
+LINKDATA.*
+
+# Python
+__pycache__/
+*.pyc
