@@ -8,7 +8,11 @@ romfs/
 exefs/
 linkdata/
 extracted/
+exports/
+textures/
 LINKDATA.*
+*.obj
+*.mtl
 
 # Python
 __pycache__/
